@@ -70,8 +70,11 @@
    - كتبنا ملف `commands.txt` فيه الأوامر الحقيقية اللي اتنفذت فعلياً مع تعليق مختصر لكل أمر، وكتبنا الدليل الشامل ده `GITHUB_TASK_COMPLETE_GUIDE_AR.md`.
 9. **عمل `git add` و `git commit` و `git push` على GitHub (✅ تمت):**
    - رفعنا الهيكل الكامل والملفات كلها من خلال **Git Bash** على الـ Branch الرئيسي `main` في `https://github.com/mazen-wagih-selim/gdg-cic-data-science-track`.
-10. **فحص ملف نوتبوك `A04` (⏳ محتاج تنزيله من Colab في 30 ثانية):**
-    - دورنا في الجهاز كله (`C:\` و `F:\` وفولدر `Downloads`): لقينا ملفات `A01` و `A02` و `A03_Solved.ipynb`، لكن **ملف نوتبوك `A04` (Weather Analyst) لسه منزلش على جهازك كملف `.ipynb` من Google Colab**، والمتصفح Chrome مكانش مفتوح فيه وضع `Remote Debugging` عشان نسحبه أوتوماتيك. التزاماً بقواعد الأمانة الأكاديمية معملناش ملف نوتبوك مزيف، وجهزنالك تحت الـ 4 أوامر الجاهزة كوبي-بيست ترفعه بيهم في 30 ثانية أول ما تنزله من Colab!
+10. **إضافة ورفع نوتبوك `A04` مع الداتا سيت عن طريق Git Bash فقط (✅ تمت بالكامل — Commit `9d15a03`):**
+    - حطينا ملف النوتبوك الحقيقي بتاعك `A04_Weather_Analyst_solved.ipynb` ومعاه ملف الداتا سيت `seattle-weather.csv` (بيانات طقس سياتل 2012–2015) جوه الفولدر الصحيح `assignments/A04_Weather_Analyst/` بدون أي تعديل يبوظ كودك أو التحليل بتاعك.
+    - فتحنا **Git Bash** ونفذنا الأوامر المطلوبة بالحرف الواحد:
+      `git status` ← `git add assignments/A04_Weather_Analyst/` ← `git commit -m "Add A04"` ← `git push`
+    - واترفع الـ Commit بنجاح على GitHub بالكود `9d15a03` وبالرسالة الدقيقة `"Add A04"`!
 11. **فحص موقع Codédex Chapter 1 ولقطة الشاشة (⏳ خطوة سريعة ليك في المتصفح):**
     - شرحنالك تحت حل الـ 6 تمارين بتوع **Chapter 1** في `https://www.codedex.io/git` خطوة بخطوة عشان تخلصهم في دقايق وتاخد الـ Screenshot الحقيقية وتسلمها على Google Classroom مع جملة الـ Private Comment الجاهزة.
 
@@ -335,7 +338,9 @@ gdg-cic-data-science-track/
 │   │   └── README.md
 │   ├── A03_Functions_Dictionaries_Strings/          # تاسك الأسبوع 3: الدوال Functions، الـ Dictionaries، وتنظيف النصوص
 │   │   └── README.md
-│   └── A04_Weather_Analyst/                         # تاسك الأسبوع 4: تحليل بيانات الطقس بـ NumPy و pandas (هيتحط هنا A04.ipynb)
+│   └── A04_Weather_Analyst/                         # تاسك الأسبوع 4: تحليل بيانات الطقس بـ NumPy و pandas
+│       ├── A04_Weather_Analyst_solved.ipynb         # نوتبوك حل تاسك A04 الكامل (مرفوع بـ Commit: Add A04)
+│       ├── seattle-weather.csv                      # ملف البيانات اليومية لطقس سياتل (2012–2015)
 │       └── README.md
 │
 ├── labs/                                            # فولدر التدريبات العملية أثناء السيشنز (Practice Labs)
@@ -441,7 +446,8 @@ gdg-cic-data-science-track/
 - [x] **Repository URL ready:** `https://github.com/mazen-wagih-selim/gdg-cic-data-science-track`
 - [x] **Private Classroom comment prepared:** جاهزة للنسخ بالأسفل مباشرة.
 - [x] **`commands.txt` created:** تم إنشاؤه ورفعه في جذر الـ Repository بالتنسيق المطلوب للـ Bonus.
-- [ ] **A04 notebook committed using Git Bash (`Add A04`):** متبقي فقط تنزيل ملف `.ipynb` الخاص بـ A04 من Google Colab وتشغيل الـ 4 أوامر المذكورة في **الخطوة 6** بالأعلى.
+- [x] **A04 notebook committed using Git Bash (`Add A04`):** تم وضع `A04_Weather_Analyst_solved.ipynb` و `seattle-weather.csv` في `assignments/A04_Weather_Analyst/` وعمل Commit بالكود `9d15a03` والرسالة `"Add A04"` ورفعه بـ `git push`.
+- [x] **Correct commit message used:** تم استخدام `"Add A04"` بالحرف الواحد.
 - [ ] **Terminal screenshot captured (Bonus):** التقط لقطة شاشة لنافذة Git Bash فور تنفيذ `git commit -m "Add A04"` و `git push`.
 - [ ] **Codédex Chapter 1 completed (all 6 exercises) & screenshot ready:** أكمل الـ 6 تمارين السريعة على `https://www.codedex.io/git` وخذ Screenshot توضح علامات الصح الستة.
 

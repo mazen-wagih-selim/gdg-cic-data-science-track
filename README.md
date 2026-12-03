@@ -44,6 +44,6 @@ gdg-cic-data-science-track/
 | A01 | First Steps in Python | variables, types, input/output | ✅ |
 | A02 | Control Flow and Lists | if, loops, lists | ✅ |
 | A03 | Functions, Dictionaries, Strings | functions, dicts, text cleaning | ✅ |
-| A04 | Weather Analyst | NumPy and pandas | ⏳ |
+| A04 | Weather Analyst | NumPy and pandas | ✅ |
 
 *Tools: Python, NumPy, pandas, Google Colab, Git & GitHub.*

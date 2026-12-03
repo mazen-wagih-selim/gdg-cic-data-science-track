@@ -1,10 +1,13 @@
 git --version  # Check installed Git version on Windows (git version 2.53.0.windows.2)
 git config --global user.name  # Verify configured global Git username (Mazen Wagih)
 git config --global user.email  # Verify configured global Git email address
-git clone https://github.com/mazen-wagih-selim/gdg-cic-data-science-track.git  # Clone the remote GitHub repository to the local machine
+git clone https://github.com/mazen-wagih-selim/gdg-cic-data-science-track.git  # Clone the remote GitHub repository locally
 cd gdg-cic-data-science-track  # Navigate into the cloned repository folder
-git status  # Check modified and untracked files in the working directory
 git branch -M main  # Ensure the primary branch is named main
 git add .  # Stage the repository folders, README files, commands.txt, and Arabic guide
-git commit -m "Initialize track repository structure and documentation"  # Commit the staged repository structure locally
-git push -u origin main  # Push the committed files to GitHub and link upstream main branch
+git commit -m "Initialize track repository structure and documentation"  # Commit initial repository structure locally
+git push -u origin main  # Push main branch to GitHub and set upstream tracking
+git status  # Check untracked A04 notebook and dataset in working directory
+git add assignments/A04_Weather_Analyst/  # Stage A04_Weather_Analyst_solved.ipynb and seattle-weather.csv
+git commit -m "Add A04"  # Commit A04 Weather Analyst assignment with exact required message
+git push  # Push the Add A04 commit to GitHub remote repository
