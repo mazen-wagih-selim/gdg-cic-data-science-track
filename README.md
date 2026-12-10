@@ -8,7 +8,7 @@ This repository serves as my course portfolio and submission hub for the **GDG o
 
 | Folder | What it holds |
 |---|---|
-| [`assignments/`](assignments/) | One folder per weekly assignment (`A01`–`A04`, …) |
+| [`assignments/`](assignments/) | One folder per weekly assignment (`A01`–`A05`, …) |
 | [`labs/`](labs/) | Practice lab notebooks and hands-on session exercises |
 | [`projects/`](projects/) | The three track projects: Data Analysis, Machine Learning, and Document Q&A (RAG) |
 | [`graduation-project/`](graduation-project/) | My team's final capstone project (Weeks 21–26) |
@@ -24,7 +24,8 @@ gdg-cic-data-science-track/
 │   ├── A01_First_Steps_in_Python/
 │   ├── A02_Control_Flow_and_Lists/
 │   ├── A03_Functions_Dictionaries_Strings/
-│   └── A04_Weather_Analyst/
+│   ├── A04_Weather_Analyst/
+│   └── A05_Clean_and_Describe/
 │
 ├── labs/
 │
@@ -45,5 +46,6 @@ gdg-cic-data-science-track/
 | A02 | Control Flow and Lists | if, loops, lists | ✅ |
 | A03 | Functions, Dictionaries, Strings | functions, dicts, text cleaning | ✅ |
 | A04 | Weather Analyst | NumPy and pandas | ✅ |
+| A05 | Clean & Describe the Store | data cleaning, combining, describing | ✅ |
 
 *Tools: Python, NumPy, pandas, Google Colab, Git & GitHub.*
