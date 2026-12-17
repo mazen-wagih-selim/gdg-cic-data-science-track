@@ -8,7 +8,7 @@ This repository serves as my course portfolio and submission hub for the **GDG o
 
 | Folder | What it holds |
 |---|---|
-| [`assignments/`](assignments/) | One folder per weekly assignment (`A01`–`A05`, …) |
+| [`assignments/`](assignments/) | One folder per weekly assignment (`A01`–`A06`, …) |
 | [`labs/`](labs/) | Practice lab notebooks and hands-on session exercises |
 | [`projects/`](projects/) | The three track projects: Data Analysis, Machine Learning, and Document Q&A (RAG) |
 | [`graduation-project/`](graduation-project/) | My team's final capstone project (Weeks 21–26) |
@@ -25,7 +25,8 @@ gdg-cic-data-science-track/
 │   ├── A02_Control_Flow_and_Lists/
 │   ├── A03_Functions_Dictionaries_Strings/
 │   ├── A04_Weather_Analyst/
-│   └── A05_Clean_and_Describe/
+│   ├── A05_Clean_and_Describe/
+│   └── A06_Tell_a_Data_Story/
 │
 ├── labs/
 │
@@ -47,5 +48,6 @@ gdg-cic-data-science-track/
 | A03 | Functions, Dictionaries, Strings | functions, dicts, text cleaning | ✅ |
 | A04 | Weather Analyst | NumPy and pandas | ✅ |
 | A05 | Clean & Describe the Store | data cleaning, combining, describing | ✅ |
+| A06 | Tell a Data Story | data visualization & EDA (Matplotlib, Seaborn) | ✅ |
 
-*Tools: Python, NumPy, pandas, Google Colab, Git & GitHub.*
+*Tools: Python, NumPy, pandas, Matplotlib, Seaborn, Google Colab, Git & GitHub.*
